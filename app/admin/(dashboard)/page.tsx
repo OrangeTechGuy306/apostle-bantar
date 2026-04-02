@@ -1,17 +1,12 @@
 'use client';
 
-import { AdminSidebar } from '@/components/admin-sidebar';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { Users, ShoppingCart, BookOpen, TrendingUp, Eye, Download } from 'lucide-react';
 
 export default function AdminDashboard() {
   return (
-    <div className="flex min-h-screen bg-background">
-      <AdminSidebar />
-      
-      <main className="flex-1">
-        <div className="p-6 sm:p-8 space-y-8">
+    <div className="p-6 sm:p-8 space-y-8">
           {/* Header */}
           <div className="flex items-center justify-between">
             <div className="space-y-2">
@@ -166,8 +161,6 @@ export default function AdminDashboard() {
               </table>
             </div>
           </div>
-        </div>
-      </main>
     </div>
   );
 }

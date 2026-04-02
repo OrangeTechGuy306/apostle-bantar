@@ -1,6 +1,5 @@
 'use client';
 
-import { AdminSidebar } from '@/components/admin-sidebar';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { Heart, Search, Eye, Trash2, CheckCircle2, Clock } from 'lucide-react';
@@ -26,11 +25,8 @@ export default function AdminPrayersPage() {
   ) || [];
 
   return (
-    <div className="flex min-h-screen bg-background">
-      <AdminSidebar />
-
-      <main className="flex-1">
-        <div className="bg-card border-b border-border px-8 py-6">
+    <>
+      <div className="bg-card border-b border-border px-8 py-6">
           <div className="flex items-center justify-between">
             <div>
               <h1 className="text-3xl font-bold text-foreground">Prayer Requests</h1>
@@ -132,7 +128,6 @@ export default function AdminPrayersPage() {
             </Card>
           </div>
         </div>
-      </main>
-    </div>
+    </>
   );
 }

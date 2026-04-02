@@ -1,6 +1,5 @@
 'use client';
 
-import { AdminSidebar } from '@/components/admin-sidebar';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { Search, Trash2, Settings } from 'lucide-react';
@@ -25,12 +24,9 @@ export default function AdminUsersPage() {
   ) || [];
 
   return (
-    <div className="flex min-h-screen bg-background">
-      <AdminSidebar />
-
-      <main className="flex-1">
-        {/* Header */}
-        <div className="bg-card border-b border-border px-8 py-6">
+    <>
+      {/* Header */}
+      <div className="bg-card border-b border-border px-8 py-6">
           <div className="flex items-center justify-between">
             <div>
               <h1 className="text-3xl font-bold text-foreground">Manage Users</h1>
@@ -139,7 +135,6 @@ export default function AdminUsersPage() {
             </Card>
           </div>
         </div>
-      </main>
-    </div>
+    </>
   );
 }

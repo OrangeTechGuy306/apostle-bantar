@@ -1,6 +1,5 @@
 'use client';
 
-import { AdminSidebar } from '@/components/admin-sidebar';
 import { Button } from '@/components/ui/button';
 import { Plus, Edit, Trash2, Search } from 'lucide-react';
 import { useQuery } from 'convex/react';
@@ -10,11 +9,7 @@ export default function AdminProductsPage() {
   const storeItems = useQuery(api.queries.getStoreItems);
 
   return (
-    <div className="flex min-h-screen bg-background">
-      <AdminSidebar />
-      
-      <main className="flex-1">
-        <div className="p-6 sm:p-8 space-y-8">
+    <div className="p-6 sm:p-8 space-y-8">
           <div className="flex items-center justify-between">
             <div className="space-y-2">
               <h1 className="text-3xl font-bold text-foreground">Products Management</h1>
@@ -90,8 +85,6 @@ export default function AdminProductsPage() {
               </table>
             </div>
           </div>
-        </div>
-      </main>
     </div>
   );
 }

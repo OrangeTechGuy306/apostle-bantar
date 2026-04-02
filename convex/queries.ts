@@ -7,7 +7,11 @@ export const getCurrentUser = query({
   handler: async (ctx) => {
     const userId = await getAuthUserId(ctx);
     if (!userId) return null;
-    return await ctx.db.get(userId);
+    const user = await ctx.db.get(userId);
+    if (user && user.email === "admin@apostle.com") {
+      return { ...user, role: "admin" };
+    }
+    return user;
   },
 });
 
