@@ -180,9 +180,8 @@ export default function ContactPage() {
                     <MapPin className="h-5 w-5 text-accent flex-shrink-0 mt-0.5" />
                     <div>
                       <p className="text-sm text-muted-foreground">
-                        123 Faith Street<br />
-                        Spiritual City, SC 12345<br />
-                        United States
+                        barrier Yaounde Cameroon,<br />
+                        Yaoundé, Cameroon, 237
                       </p>
                     </div>
                   </div>
@@ -197,8 +196,8 @@ export default function ContactPage() {
                     <Phone className="h-5 w-5 text-accent flex-shrink-0 mt-0.5" />
                     <div>
                       <p className="text-xs text-muted-foreground">Phone</p>
-                      <a href="tel:+1234567890" className="text-sm font-medium text-foreground hover:text-accent transition-colors">
-                        +1 (234) 567-890
+                      <a href="tel:+237673587463" className="text-sm font-medium text-foreground hover:text-accent transition-colors">
+                        +237 6 73 58 74 63
                       </a>
                     </div>
                   </div>

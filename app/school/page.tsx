@@ -55,8 +55,8 @@ export default function SchoolPage() {
 
             <div className="rounded-lg overflow-hidden border-4 border-accent/20 bg-muted aspect-square">
               <img
-                src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=500&fit=crop"
-                alt="Leadership School"
+                src="/apostle3.png"
+                alt="BANTAR Leadership School"
                 className="w-full h-full object-cover"
               />
             </div>

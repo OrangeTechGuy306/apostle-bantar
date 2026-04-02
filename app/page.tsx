@@ -100,7 +100,7 @@ export default function HomePage() {
             <div className="relative">
               <div className="aspect-square rounded-lg overflow-hidden border-4 border-accent/20 bg-muted">
                 <img
-                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=500&fit=crop"
+                  src="/apostle.png"
                   alt="Apostle Godwin BANTAR"
                   className="w-full h-full object-cover"
                 />

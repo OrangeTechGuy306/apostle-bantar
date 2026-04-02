@@ -24,8 +24,8 @@ export default function AboutPage() {
             <div>
               <div className="aspect-square rounded-lg overflow-hidden border-4 border-accent/20 bg-muted">
                 <img
-                  src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=500&fit=crop"
-                  alt="Ministry History"
+                  src="/apostle2.png"
+                  alt="Apostle Godwin BANTAR Ministry History"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -125,7 +125,7 @@ export default function AboutPage() {
                 <div className="sticky top-24 space-y-6">
                   <div className="rounded-lg overflow-hidden border-4 border-accent/20 bg-muted">
                     <img
-                      src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=500&fit=crop"
+                      src="/apostle.png"
                       alt="Apostle Godwin BANTAR"
                       className="w-full h-full object-cover aspect-[3/4]"
                     />
@@ -165,11 +165,20 @@ export default function AboutPage() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {[1, 2, 3, 4, 5, 6, 7, 8].map((item) => (
-              <div key={item} className="rounded-lg overflow-hidden border border-border bg-muted hover:shadow-lg transition-shadow aspect-square">
+            {[
+              { src: '/apostle.png', alt: 'Apostle BANTAR Preaching' },
+              { src: '/apostle2.png', alt: 'Apostle BANTAR in Session' },
+              { src: '/apostle3.png', alt: 'Apostle BANTAR with Community' },
+              { src: '/logo.png', alt: 'Apostle BANTAR Ministry Logo' },
+              { src: '/apostle.png', alt: 'Apostle BANTAR Healing Session' },
+              { src: '/apostle2.png', alt: 'Apostle BANTAR Teaching' },
+              { src: '/apostle3.png', alt: 'Ministry Event' },
+              { src: '/logo.png', alt: 'Global Impact' },
+            ].map((item, i) => (
+              <div key={i} className="rounded-lg overflow-hidden border border-border bg-muted hover:shadow-lg transition-shadow aspect-square">
                 <img
-                  src={`https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=300&h=300&fit=crop&q=80`}
-                  alt={`Gallery image ${item}`}
+                  src={item.src}
+                  alt={item.alt}
                   className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
                 />
               </div>

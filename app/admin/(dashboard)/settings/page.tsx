@@ -38,14 +38,14 @@ export default function AdminSettingsPage() {
               />
             </div>
 
-            <div className="space-y-2">
-              <label className="text-sm font-medium text-foreground">Phone Number</label>
-              <input
-                type="tel"
-                defaultValue="+1 (555) 123-4567"
-                className="w-full px-4 py-2 rounded-lg border border-border bg-background text-foreground focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent"
-              />
-            </div>
+              <div className="space-y-2">
+                <label className="text-sm font-medium text-foreground">Phone Number</label>
+                <input
+                  type="tel"
+                  defaultValue="+237 6 73 58 74 63"
+                  className="w-full px-4 py-2 rounded-lg border border-border bg-background text-foreground focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent"
+                />
+              </div>
           </div>
         </div>
 

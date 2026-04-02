@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { Facebook, Instagram, Twitter, Mail, Phone, MapPin } from 'lucide-react';
+import { Facebook, Instagram, Youtube, Mail, Phone, MapPin } from 'lucide-react';
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -13,11 +13,15 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-8 py-12 sm:grid-cols-2 lg:grid-cols-4">
           {/* About Section */}
           <div className="space-y-4">
-            <div className="flex items-center gap-2">
-              <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-accent">
-                <span className="text-sm font-bold text-accent-foreground">AB</span>
-              </div>
-              <div className="flex flex-col">
+            <div className="flex items-center gap-3">
+            <div className="flex h-12 w-12 items-center justify-center rounded-lg overflow-hidden flex-shrink-0">
+              <img 
+                src="/logo.png" 
+                alt="Apostle BANTAR Logo" 
+                className="h-full w-full object-contain"
+              />
+            </div>
+            <div className="flex flex-col">
                 <span className="text-sm font-bold">Apostle Godwin</span>
                 <span className="text-xs">BANTAR Ministry</span>
               </div>
@@ -88,14 +92,15 @@ export function Footer() {
               </div>
               <div className="flex items-start gap-2">
                 <Phone className="h-4 w-4 mt-0.5 flex-shrink-0 text-accent" />
-                <a href="tel:+1234567890" className="text-background/80 hover:text-accent transition-colors">
-                  +1 (234) 567-890
+                <a href="tel:+237673587463" className="text-background/80 hover:text-accent transition-colors">
+                  +237 6 73 58 74 63
                 </a>
               </div>
               <div className="flex items-start gap-2">
                 <MapPin className="h-4 w-4 mt-0.5 flex-shrink-0 text-accent" />
                 <address className="text-background/80 not-italic">
-                  123 Faith Street, Spiritual City, SC 12345
+                  barrier Yaounde Cameroon,<br />
+                  Yaoundé, Cameroon, 237
                 </address>
               </div>
             </div>
@@ -105,14 +110,26 @@ export function Footer() {
         {/* Social Links & Copyright */}
         <div className="border-t border-background/20 py-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div className="flex gap-4">
-            <a href="#" aria-label="Facebook" className="text-background/80 hover:text-accent transition-colors">
+            <a 
+              href="https://www.facebook.com/share/17fyN24is6/" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              aria-label="Facebook" 
+              className="text-background/80 hover:text-accent transition-colors"
+            >
               <Facebook className="h-5 w-5" />
+            </a>
+            <a 
+              href="https://youtube.com/@End-timeApostolic?si=mXoUTkmHRT71P3xq" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              aria-label="YouTube" 
+              className="text-background/80 hover:text-accent transition-colors"
+            >
+              <Youtube className="h-5 w-5" />
             </a>
             <a href="#" aria-label="Instagram" className="text-background/80 hover:text-accent transition-colors">
               <Instagram className="h-5 w-5" />
-            </a>
-            <a href="#" aria-label="Twitter" className="text-background/80 hover:text-accent transition-colors">
-              <Twitter className="h-5 w-5" />
             </a>
           </div>
           <div className="text-sm text-background/60">
