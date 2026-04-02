@@ -1,0 +1,8 @@
+
+.env.local
+.env
+node_modules/
+.agents/
+.kiro/
+.next/
+.turbo/
